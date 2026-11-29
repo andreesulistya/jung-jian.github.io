@@ -59,6 +59,43 @@
 /* Keep the AI page and navigation source intact, but hide its menubar entry for now. */
 .tabs#tabs .tab[data-page="assistant"]{display:none!important}
 #bottomnav [data-page="assistant"]{display:none!important}
+
+/* Floating Netflix-inspired mobile navigation */
+@media(max-width:760px){
+  .shell{padding-bottom:125px}
+  .bottomnav{
+    position:fixed;display:flex;z-index:950;
+    left:50%;right:auto;bottom:calc(10px + env(safe-area-inset-bottom,0px));
+    transform:translateX(-50%);
+    width:calc(100% - 28px);max-width:560px;
+    padding:7px;gap:3px;justify-content:stretch;align-items:center;
+    background:rgba(48,48,48,.96);backdrop-filter:blur(16px);
+    -webkit-backdrop-filter:blur(16px);
+    border:1px solid rgba(255,255,255,.12);border-radius:999px;
+    box-shadow:0 8px 28px rgba(0,0,0,.24)
+  }
+  .bottomnav button{
+    flex:1;min-width:0;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:4px;
+    padding:8px 3px;border:0;border-radius:999px;
+    color:#a3a3a3;background:transparent;font-size:10px;
+    line-height:1.15;font-weight:500
+  }
+  .bottomnav button .nav-icon{
+    display:block;width:23px;height:23px;padding:0;
+    border-radius:0;background:transparent;color:currentColor;
+    stroke:currentColor;stroke-width:1.9
+  }
+  .bottomnav button.active{
+    color:#fff;background:#484848;font-weight:700
+  }
+  .bottomnav button.active .nav-icon{
+    width:23px;height:23px;padding:0;border-radius:0;
+    background:transparent;color:#fff;stroke-width:2
+  }
+  .log-fab{bottom:calc(91px + env(safe-area-inset-bottom,0px))}
+}
+
 </style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body><div class="session-loader" id="sessionLoader" role="status" aria-live="polite"><div class="session-loader-card"><div class="session-spinner"></div><strong>Memeriksa sesi login...</strong><span>Menyiapkan tracker kamu</span></div></div>
