@@ -69,16 +69,16 @@
     transform:translateX(-50%);
     width:calc(100% - 28px);max-width:560px;
     padding:7px;gap:3px;justify-content:stretch;align-items:center;
-    background:rgba(48,48,48,.96);backdrop-filter:blur(16px);
+    background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(16px);
     -webkit-backdrop-filter:blur(16px);
-    border:1px solid rgba(255,255,255,.12);border-radius:999px;
-    box-shadow:0 8px 28px rgba(0,0,0,.24)
+    border:1px solid var(--line);border-radius:999px;
+    box-shadow:0 8px 28px rgba(37,54,45,.14)
   }
   .bottomnav button{
     flex:1;min-width:0;display:flex;flex-direction:column;
     align-items:center;justify-content:center;gap:4px;
     padding:8px 3px;border:0;border-radius:999px;
-    color:#a3a3a3;background:transparent;font-size:10px;
+    color:var(--muted);background:transparent;font-size:10px;
     line-height:1.15;font-weight:500
   }
   .bottomnav button .nav-icon{
@@ -87,11 +87,11 @@
     stroke:currentColor;stroke-width:1.9
   }
   .bottomnav button.active{
-    color:#fff;background:#484848;font-weight:700
+    color:var(--green);background:var(--sage);font-weight:700
   }
   .bottomnav button.active .nav-icon{
     width:23px;height:23px;padding:0;border-radius:0;
-    background:transparent;color:#fff;stroke-width:2
+    background:transparent;color:var(--green);stroke-width:2
   }
   .log-fab{bottom:calc(91px + env(safe-area-inset-bottom,0px))}
 }
